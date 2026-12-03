@@ -7,7 +7,10 @@ Companion web app to flip the switch:
 [app-under-maintenance-control-panel](https://github.com/sharmadhiraj/app-under-maintenance-control-panel)
 ([live demo](https://sharmadhiraj.github.io/app-under-maintenance-control-panel/)).
 
-<img src="docs/demo.gif" width="640" alt="Toggling maintenance in the control panel blocks the app instantly">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/demo-dark.gif">
+  <img src="docs/demo-light.gif" width="640" alt="Toggling maintenance in the control panel blocks the app instantly">
+</picture>
 
 ## How it works
 
