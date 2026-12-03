@@ -1,3 +1,11 @@
 <resources>
-    <string name="app_name">App Under Maintenance Demo</string>
+    <string name="app_name">Under Maintenance Demo</string>
+    <string name="home_title">App is live</string>
+    <string name="home_subtitle">This app watches a Firebase switch. Try it:</string>
+    <string name="home_step_1">1. Open the control panel</string>
+    <string name="home_step_2">2. Turn maintenance on</string>
+    <string name="home_step_3">3. This app is blocked instantly. Turn it off and it is back.</string>
+    <string name="maintenance_title">Under maintenance</string>
+    <string name="maintenance_default_message">We will be back shortly. Please try again later.</string>
+    <string name="close_app">Close app</string>
 </resources>
